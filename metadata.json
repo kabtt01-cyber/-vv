@@ -1,0 +1,6 @@
+{
+  "name": "Prime POS",
+  "description": "نظام كاشير وإدارة مبيعات احترافي متكامل بـ RTL وواجهة عربية مميزة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
